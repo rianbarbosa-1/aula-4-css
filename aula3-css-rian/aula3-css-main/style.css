@@ -1,0 +1,146 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700;800&display=swap');
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border box;
+    font-family: 'poppins', sans-serif;
+}
+
+/*cor do fundo do site*/
+body{
+    display:flex;
+    justify-content:center;
+    align-items: center;
+    min-height: 100vh;  /*View Height representa 100% da altura visivel da pagina*/
+   background:#006c10 
+}
+
+/*HEADER*/
+.header{
+    text-align: center;
+    padding: 40px 20px 20px;
+}
+
+.banner h1{
+    font-size:2.5rem;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+.banner p{
+    font-size: 1.1rem;
+    opacity: 0.8;
+}
+
+/* NAVBAR*/
+.navbar ul{
+    display:flex;
+    justify-content: center;
+    gap: 20px;
+    list-style: none;
+    margin-top: 20px;
+    flex-wrap: wrap;
+    padding: 0;
+}
+
+.navbar a:hover{
+    color:#00c6ff
+}
+
+.container{
+    display:flex;
+    justify-content:center;
+    align-items: center;
+    flex-wrap: wrap;
+    max-width: 1200px;
+}
+.container .card{
+    position: relative;
+    width: 320px;
+    height: 440px;
+    box-shadow: inset 5px 5px 15px rgba(255,255,255,0.05),5px 5px 15px rgba(0,0,0,0.9); border-radius: 15px;
+    margin: 30px;
+}
+
+.container .card .box{
+    position:absolute;
+    top:20px;
+    left:20px;
+    right: 20px;
+    bottom: 20px;
+    background: #3f8d31;
+    border:1px solid#222;
+    border-radius: 15px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.5s;
+}
+
+.container .card .box:hover{
+    transform: translateY(50px);
+    background: linear-gradient(45deg,#00ff77,4a00e0);
+    box-shadow: 0 15px 35px #62ff4366;
+}
+
+.container .card .box{
+    padding: 20px;
+    text-align: center;
+}
+
+.container .card .box .content .icon{
+    font-size: 4em;
+    color:#8e2de2;
+    margin-bottom: 10px;
+    transition: 0.5s;
+}
+.container .card:hover .box .content .icon{
+    color:#00ff77;
+    transform:scale(1.1)
+}
+
+.container .card .box .content h2{
+    position:center;
+    top:-10px;
+    right: 30px;
+    font-size: 8em;
+    color: rgba(255,255,255,0.03);
+    pointer-events: none;
+}
+
+.container .card .box .content h3{
+    font-size: 1.8em;
+    color: #222;
+    mergin-bottom:10px;
+}
+
+.container .card .box .content p{
+    font-size: 0.9em;
+    font-weight: 300;
+    color:#000000;
+    line-height:1.6;
+    transition: 0.5s;
+}
+
+.container .card:hover .box .content p{
+    color:#006c10
+}
+
+.container .card .box .content a {
+    position: relative;
+    display:inline-block;
+    padding:10px 25px;
+    background: #00ff77;
+    margin-top:20px;
+    border-radius:30px;
+   color: #f3ebeb;
+    text-decoration:none;
+    transition:0.5s;
+}
+
+.container .card:hover .box .content a {
+background: #00d2ff;
+color:#fff;
+box-shadow:0 5px 15px rgba(0,210,255,0.4);
+}
+
